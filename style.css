@@ -18,9 +18,7 @@ body {
   font-weight: bold;
 }
 
-.greeting{
-  display: flex;
-  justify-content: center;
-  align-item: center;
+h2 {
   color: #4ade80;
+  font-weight: bold;
 }
