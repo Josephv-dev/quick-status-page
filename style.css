@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  background: black;
+  color: #f8fafc;
+  padding: 2rem;
+}
+
+.card{
+  max-width: 480px;
+  margin: auto;
+  background: #1e293b;
+  padding 1.5rem;
+  border-radius: 10px
+}
+
+.ok{
+  color: #4ade80;
+  font-weight bold;
+}
